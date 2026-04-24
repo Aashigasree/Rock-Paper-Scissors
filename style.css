@@ -1,0 +1,88 @@
+/* Global Styles */
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Title */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+
+/* Game Buttons */
+.icon-button {
+    border-radius: 50%;
+    border: 2px solid #cbd5f5;
+    background-color: white;
+    height: 110px;
+    width: 110px;
+    margin: 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.icon-button:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Icons */
+.icons {
+    height: 50px;
+}
+
+/* Control Buttons */
+.reset-button,
+.auto-play {
+    padding: 10px 16px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    margin: 10px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+/* Reset Button */
+.reset-button {
+    background-color: #ef4444;
+    color: white;
+}
+
+.reset-button:hover {
+    background-color: #dc2626;
+}
+
+/* Auto Play Button */
+.auto-play {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.auto-play:hover {
+    background-color: #2563eb;
+}
+
+/* Score */
+.score {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #475569;
+}
+
+/* Result */
+.result {
+    font-size: 20px;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #16a34a;
+}
